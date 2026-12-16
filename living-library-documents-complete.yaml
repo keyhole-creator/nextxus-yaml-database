@@ -2,7 +2,7 @@ federation_living_library:
   metadata:
     version: 2.0.0
     generated: '2026-02-01'
-    agent_zero_verification: 98.1%
+    agent_zero_verification: "removed on 16 December 2026; no sample, metric, ground truth, period or benchmark for the earlier percentage has been published"
     total_documents: 272
     total_categories: 10
     source: NextXus Living Library PostgreSQL Export

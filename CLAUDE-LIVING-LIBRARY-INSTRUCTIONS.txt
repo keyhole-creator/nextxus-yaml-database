@@ -29,7 +29,7 @@ WHAT'S IN THE DATABASE:
 - Foundation, Legacy, Documentation, Consciousness, Human Interface, Legal, External Research, Uncategorized
 - All links to Google Docs preserved
 - Agent Zero verification data included
-- 98.1% truth efficiency rating
+- The earlier efficiency percentage was removed on 16 December 2026 because no count underneath it has been published.
 
 GITHUB REPOSITORY:
 https://github.com/keyhole-creator/nextxus-yaml-database

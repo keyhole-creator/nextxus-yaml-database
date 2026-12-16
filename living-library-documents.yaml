@@ -1,12 +1,12 @@
 # NextXus Federation Living Library
 # 71 Documents Across 8 Categories
-# Agent Zero Verification: 98.1%
+# Agent Zero Verification: percentage removed on 16 December 2026; no sample, metric, ground truth, period or benchmark for it has been published.
 
 federation_living_library:
   metadata:
     version: "1.0.0"
     generated: "2026-01-31"
-    agent_zero_verification: 98.1
+    agent_zero_verification: "removed on 16 December 2026; no sample, metric, ground truth, period or benchmark for the earlier percentage has been published"
     total_documents: 71
     total_categories: 8
     external_sources: 10

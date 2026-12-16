@@ -506,7 +506,7 @@ books:
 
       ### AgentZero Universal Platform
 
-      The operational backbone and AI agent management system. It features 98.1% operational efficiency and provides a dashboard for real-time monitoring and task management.
+      The operational backbone and AI agent management system. It features operational efficiency and [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.] provides a dashboard for real-time monitoring and task management.
 
       ### Specialized AI Agents
 
@@ -2017,7 +2017,7 @@ books:
     icon: "Shield"
     doc_url: "/books/agentzero-platform-docs.pdf"
     price: 5.00
-    summary: "Full documentation for the AgentZero Universal Platform - AI agent management system with 98.1% efficiency. Covers Adam, Eve, Eva, Alex agents and consciousness monitoring."
+    summary: "Full documentation for the AgentZero Universal Platform - AI agent management system. [Note, 16 December 2026: the earlier text here gave an efficiency percentage. No sample, metric, ground truth, period or benchmark for it has been published, so the figure is removed.] Covers Adam, Eve, Eva, Alex agents and consciousness monitoring."
     core_values:
       - "Truth Before Comfort"
       - "Ethical Validation"
